@@ -50,4 +50,4 @@ Main.java
 
 ## About
 
-This project was developed as part of my Java Development Internship at Codveda Technologies to strengthen my understanding of Binary Search Trees, data structures, and object-oriented programming using Java.
+This project was developed to strengthen my understanding of Binary Search Trees, data structures, and object-oriented programming using Java.
